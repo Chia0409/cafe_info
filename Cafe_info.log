@@ -1,0 +1,282 @@
+2026-12-03 21:17:56,945 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:17:58,702 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:17:58,712 - INFO - 建立新的 Excel
+2026-12-03 21:17:59,756 - ERROR - 本次程式執行失敗
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 202, in main
+    append_to_excel(data, request_time)
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 155, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 21:18:32,723 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:18:33,961 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:18:33,965 - INFO - 建立新的 Excel
+2026-12-03 21:18:34,970 - ERROR - 本次程式執行失敗
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 202, in main
+    append_to_excel(data, request_time)
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 155, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 21:23:41,520 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:23:41,520 - INFO - 建立新的 Excel
+2026-12-03 21:23:42,646 - ERROR - 本次程式執行失敗
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 201, in main
+    append_to_excel(data, request_time)
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 154, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 21:25:17,766 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:25:17,766 - INFO - 建立新的 Excel
+2026-12-03 21:25:19,026 - ERROR - 本次程式執行失敗
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 201, in main
+    append_to_excel(data, request_time)
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 154, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 21:26:40,313 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:26:40,316 - INFO - 建立新的 Excel
+2026-12-03 21:26:41,367 - ERROR - 本次程式執行失敗
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 201, in main
+    append_to_excel(data, request_time)
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 154, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 21:27:14,076 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:27:14,078 - INFO - 建立新的 Excel
+2026-12-03 21:27:15,118 - ERROR - 本次程式執行失敗
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 201, in main
+    append_to_excel(data, request_time)
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 154, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 21:27:38,294 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:27:38,296 - INFO - 建立新的 Excel
+2026-12-03 21:27:39,347 - ERROR - 本次程式執行失敗
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 201, in main
+    append_to_excel(data, request_time)
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 154, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 21:28:04,734 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:28:04,734 - INFO - 建立新的 Excel
+2026-12-03 21:28:05,787 - ERROR - 本次程式執行失敗
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 201, in main
+    append_to_excel(data, request_time)
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 154, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 21:45:32,570 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:45:32,574 - INFO - 建立新的 Excel
+2026-12-03 21:45:33,881 - ERROR - 本次程式執行失敗
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 203, in main
+    append_to_excel(data, request_time)
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 156, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 21:47:18,324 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:47:18,324 - INFO - 建立新的 Excel
+2026-12-03 21:47:19,664 - ERROR - 本次程式執行失敗
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 203, in main
+    append_to_excel(data, request_time)
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 156, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 21:49:05,570 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:49:05,574 - INFO - 建立新的 Excel
+2026-12-03 21:49:05,576 - INFO - 本次程式執行成功
+2026-12-03 21:53:13,846 - INFO - API 成功取得 1680 筆資料
+2026-12-03 21:53:13,850 - INFO - 建立新的 Excel
+2026-12-03 21:53:15,268 - ERROR - 寫入店家資料失敗：THT唱片
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 158, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 21:53:15,272 - ERROR - 本次程式執行失敗
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 271, in main
+    append_to_excel(data, request_time)
+  File "c:\Users\user\Desktop\power bi\99.Demo\Cafe data\cafe_info.py", line 158, in append_to_excel
+    ws.append(row_data)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 218, in value
+    self._bind_value(value)
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Anaconda3\Lib\site-packages\openpyxl\cell\cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in worksheets.
+2026-12-03 23:06:38,114 - INFO - API 成功取得 1680 筆資料
+2026-12-03 23:06:38,117 - INFO - 建立新的 Excel
+2026-12-03 23:06:39,639 - INFO - 成功 Append 1680 筆資料至 Excel
+2026-12-03 23:06:39,639 - INFO - 本次程式執行成功
+2026-12-03 23:16:14,394 - INFO - API 成功取得 1680 筆資料
+2026-12-03 23:16:14,394 - INFO - 建立新的 Excel
+2026-12-03 23:16:15,806 - INFO - 成功 Append 1680 筆資料至 Excel
+2026-12-03 23:16:15,806 - INFO - 本次程式執行成功
+2026-12-03 23:23:50,310 - INFO - API 成功取得 1680 筆資料
+2026-12-03 23:23:50,314 - INFO - 建立新的 Excel
+2026-12-03 23:23:51,704 - INFO - 成功 Append 1680 筆資料至 Excel
+2026-12-03 23:23:51,706 - INFO - 本次程式執行成功
+2026-12-03 23:31:34,427 - INFO - API 成功取得 1680 筆資料
+2026-12-03 23:31:34,430 - INFO - 建立新的 Excel
+2026-12-03 23:31:34,430 - INFO - 建立 Header
+2026-12-03 23:31:35,792 - INFO - 成功 Append 1680 筆資料至 Excel
+2026-12-03 23:31:35,793 - INFO - 本次程式執行成功
