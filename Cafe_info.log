@@ -280,3 +280,7 @@ openpyxl.utils.exceptions.IllegalCharacterError: THT唱片 cannot be used in wo
 2026-12-03 23:31:34,430 - INFO - 建立 Header
 2026-12-03 23:31:35,792 - INFO - 成功 Append 1680 筆資料至 Excel
 2026-12-03 23:31:35,793 - INFO - 本次程式執行成功
+2026-12-04 22:37:29,285 - INFO - API 成功取得 1680 筆資料
+2026-12-04 22:37:29,612 - INFO - 讀取既有 Excel
+2026-12-04 22:37:32,976 - INFO - 成功 Append 1680 筆資料至 Excel
+2026-12-04 22:37:32,976 - INFO - 本次程式執行成功

@@ -94,8 +94,6 @@ def fetch_api_data():
 # ===
 # # 3. build Excel and read
 # ===
-
-
 def get_workbook():
 
     # Step 1：確認 Excel 是否存在
@@ -151,7 +149,7 @@ def get_workbook():
 
 # ===
 # 4. Append data to Excel
-# ===
+# ====
 def append_to_excel(data, request_time):
 
     wb, ws = get_workbook()
@@ -190,22 +188,7 @@ def append_to_excel(data, request_time):
         time_cell.number_format = "yyyy/mm/dd-hh:mm"
     print("step2-1 over")
     
-    # # 更新 Excel 欄寬
-    # for column_cells in ws.columns:
 
-    #     max_length = max(
-    #         len(str(cell.value)) if cell.value is not None else 0
-    #         for cell in column_cells
-    #     )
-
-    #     ws.column_dimensions[
-    #         column_cells[0].column_letter
-    #     ].width = min(max_length + 3, 35)
-
-    # # 更新篩選範圍
-    # ws.auto_filter.ref = ws.dimensions
-    # print("step2-2 over")
-    
     # 儲存 Excel
     wb.save(Excel_PATH)
 
