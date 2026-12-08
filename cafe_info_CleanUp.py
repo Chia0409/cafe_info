@@ -69,11 +69,6 @@ def get_city_from_address(address):
         reverse=True
     )
 
-
-
-
-
-    # city_1 = sorted()
     for alias, standard_city in city_aliases:
         if alias in address:
             found_cities.append(standard_city)
@@ -151,39 +146,6 @@ def get_address_city(address):
 # ==========================================
 # 7. 取得 MRT 捷運站名稱
 # ==========================================
-
-# def get_mrt_stations(mrt_text):
-
-#     # Step 1. 檢查是否為空值
-#     if pd.isna(mrt_text) or not str(mrt_text).strip():
-#         return []
-
-#     mrt_text = str(mrt_text).strip()
-
-#     # Step 2. 如果出現「公車」，移除公車及後續所有資訊
-#     mrt_text = mrt_text.split("公車")[0]
-
-#     # Step 3. 將捷運站名稱依照長度排序（長名稱優先）
-#     station_names = list(mrt_dict.keys())
-#     station_names.sort(key=len, reverse=True)
-
-#     remaining_text = mrt_text
-#     found_stations = []
-
-#     # Step 4. 從文字中辨識捷運站名
-#     for station in station_names:
-
-#         if station in remaining_text:
-
-#             found_stations.append(station)
-
-#             # 移除已辨識的站名，避免短站名重複匹配
-#             remaining_text = remaining_text.replace(
-#                 station,
-#                 " " * len(station)
-#             )
-
-#     return found_stations
 def get_mrt_stations(mrt_text):
 
     # Step 1. 檢查是否為空值
@@ -197,11 +159,7 @@ def get_mrt_stations(mrt_text):
 
     # Step 3. 將捷運站別名轉換成標準站名
     for alias, standard_name in MRT_ALIASES.items():
-
-        mrt_text = mrt_text.replace(
-            alias,
-            standard_name
-        )
+        mrt_text = mrt_text.replace(alias,standard_name)
 
     # Step 4. 將捷運站名稱依照長度排序（長名稱優先）
     station_names = list(mrt_dict.keys())
@@ -212,22 +170,48 @@ def get_mrt_stations(mrt_text):
 
     # Step 5. 從文字中辨識捷運站名
     for station in station_names:
-
         if station in remaining_text:
-
             found_stations.append(station)
 
             # 移除已辨識的站名，避免短站名重複匹配
-            remaining_text = remaining_text.replace(
-                station,
-                " " * len(station)
-            )
-
+            remaining_text = remaining_text.replace(station," " * len(station))
     return found_stations
+
+
+
+
+# ==========================================
+# 8. 透過 MRT 捷運站取得縣市
+# ==========================================
+
+def get_city_from_mrt(mrt_text):
+    # 取得 MRT 文字中出現的捷運站
+    found_stations = get_mrt_stations(mrt_text)
+
+    # 如果沒有找到任何捷運站
+    if not found_stations:
+        return "未辨識"
+    
+    # 儲存捷運站所屬縣市
+    found_cities = []
+    for station in found_stations:
+        # 從 mrt_dict 取得該站的資料
+        city = mrt_dict[station]["city"]
+        found_cities.append(city)
+
+    # 去除重複縣市
+    found_cities = list(dict.fromkeys(found_cities))
+
+    # 如果所有捷運站都屬於同一個縣市
+    if len(found_cities) == 1:
+        return found_cities[0]
+
+    # 如果捷運站分別位於不同縣市
+    return "不確定"
+
 # ==========================================
 # 8. 清理 MRT 資料
 # ==========================================
-
 def clean_mrt_text(mrt_text):
 
     # 如果原始 MRT 欄位是空值
@@ -246,40 +230,6 @@ def clean_mrt_text(mrt_text):
     # 有原始資料，但找不到任何捷運站
     return "未辨識"
 
-
-
-# ==========================================
-# 8. 透過 MRT 捷運站取得縣市
-# ==========================================
-
-def get_city_from_mrt(mrt_text):
-
-    # 取得 MRT 文字中出現的捷運站
-    found_stations = get_mrt_stations(mrt_text)
-
-    # 如果沒有找到任何捷運站
-    if not found_stations:
-        return "未辨識"
-
-    # 儲存捷運站所屬縣市
-    found_cities = []
-
-    for station in found_stations:
-
-        # 從 mrt_dict 取得該站的資料
-        city = mrt_dict[station]["city"]
-
-        found_cities.append(city)
-
-    # 去除重複縣市
-    found_cities = list(dict.fromkeys(found_cities))
-
-    # 如果所有捷運站都屬於同一個縣市
-    if len(found_cities) == 1:
-        return found_cities[0]
-
-    # 如果捷運站分別位於不同縣市
-    return "不確定"
 
 
 # ==========================================

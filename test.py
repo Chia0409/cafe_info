@@ -1,39 +1,105 @@
-# # * **反例（把整套流程攤在呼叫端，容易漏步或寫錯）：**
-# #   假設送出一筆資料前，必須依序做三件事：驗證欄位、補上時間戳記、組裝成標準紀錄。如果沒有模組層級函式把這三步包起來，每次在迴圈裡都要手動呼叫好幾個步驟：
+import pandas as pd
 
-# def validate_amount(amount: int) -> bool:
-#     return amount > 0
-# def attach_channel(amount: int, channel: str) -> dict:
-#     return {"amount": amount, "channel": channel}
+MRT_ALIASES = {
+    "世貿/101": "台北101/世貿",
+    "世貿/台北101": "台北101/世貿",
+    "小巨蛋": "台北小巨蛋",
+    "市府": "市政府"
+}
+mrt_aliases = sorted(
+    MRT_ALIASES.items(),
+    key=lambda x: len(x[0]),
+    reverse=True
+)
 
+x = MRT_ALIASES.items()
+y = mrt_aliases
+# print(x)
+# print(type(x))
 
-# amounts = [500, -10, 1200]
-# valid_logs = []
-# # 每次都要自己控管順序與條件，流程散落在外層
-# for amt in amounts:
-#     if validate_amount(amt):
-#         record = attach_channel(amt, "API")
-#         valid_logs.append(record)
-#         print(valid_logs)
+# print(y)
+# print(type(y))
 
+dic = {
+    "a":[1,3,5],
+    "b":[2,4,6],
+}
+for key, value in dic.items():
+    l = [v for v in value if v >3]
+print(l)
 
-# # * **正例：**
-# def _validate_amount(amount: int) -> bool:
-#   return amount > 0
-# def build_valid_record(amount: int, channel: str = "API") -> dict | None:
-#   if not _validate_amount(amount):
-#     return None
-#   return {"amount": amount, "channel": channel}
+MRTdata = [
+    # 松山新店線 (G)
+    ("新店", "G", "新店區", "新北市"),
+    ("新店區公所", "G", "新店區", "新北市"),
+    ("七張", "G", "新店區", "新北市"),
+    ("小碧潭", "G", "新店區", "新北市"),
+    ("大坪林", "G,Y", "新店區", "新北市"),
+    ("景美", "G", "文山區", "臺北市"),
+    ("萬隆", "G", "文山區", "臺北市"),
+    ("公館", "G", "中正區", "臺北市"),
+    ("台電大樓", "G", "大安區", "臺北市"),
+    ("古亭", "G,O", "中正區", "臺北市"),
+    ("小南門", "G", "中正區", "臺北市"),
+    ("西門", "G,BL", "萬華區", "臺北市"),
+    ("北門", "G", "大同區", "臺北市"),
+    ("松江南京", "G,O", "中山區", "臺北市"),
+    ("台北小巨蛋", "G", "松山區", "臺北市"),
+    ("南京三民", "G", "松山區", "臺北市"),
+    ("松山", "G", "松山區", "臺北市")
+  ]
+MRT_df = pd.DataFrame(MRTdata, columns=["name", "line", "district", "city"])
+mrt_dict = MRT_df.set_index("name").to_dict(orient="index")
+# print(mrt_dict)
+city_list = []
+for station_name, data in mrt_dict.items():  
+  # print(data["city"])
+  city_list.append(data["city"])
 
+# print(city_list)
+# print(len(city_list))
+# for c in set(city_list):
+#    print(f"{c}: {city_list.count(c)}")
 
-# amounts = [500, -10, 1200]
-# valid_logs = []
+c = city_list.count("臺北市")
+print(f"臺北市:{c}")
+   
+city_count_dict = {}
+for c in city_list:
+  city_count_dict[c] = city_count_dict.get(c,0) +1
 
-# for amt in amounts:
-#   rec = build_valid_record(amt)
-#   if rec is not None:
-#     valid_logs.append(rec)
+# print(city_count_dict)
+   
+# city_count_dict = {
+#     city: city_list.count(city)
+#     for city in set(city_list)
+# }
 
-mrt_text = '公館站3號出口步4分, 台電大樓站2號出口步9分/公車站"台大"步2分'
-mrt_text = mrt_text.split("公車")[0]
-print(mrt_text)
+# print(city_count_dict)
+
+from collections import Counter
+
+city_count_dict = Counter(city_list)
+
+# print(city_count_dict)
+
+# print(type(city_count_dict))
+data = [
+    ("公館", "G", "中正區", "臺北市"),
+    ("台電大樓", "G", "大安區", "臺北市"),
+    ("古亭", "G,O", "中正區", "臺北市")
+]
+
+for i in range(1,3):
+   print(i)
+   for j in range(1,i):
+    print("j"+str(j))
+print("---------------")
+for i in range(1,3):
+  for j in range(1,i):
+    print(i, "j"+str(j))
+print("---------------")
+for i in range(1,4):
+  print(i)
+  for j in range(1,i):
+    print(i, "j"+str(j)+" ", end = "")
